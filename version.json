@@ -1,9 +1,6 @@
 {
-  "versionCode": 2,
+  "versionCode": 3,
   "versionName": "1.1.0",
-  "title": "تحديث جديد لتطبيق بناءك",
-  "notes": "تحسينات في الأداء ولوحة السلم.",
-  "apkUrl": "https://github.com/ek01099668377-source/benaak-updates/releases/download/v1.1.0/benaak-v1.1.0.apk",
-  "sha256": "ddbfe27194deafad1a6098851882a3a1de166e1a6972ebab843e2ecb29ea0c6a",
-  "forceUpdate": false
+  "apkUrl": "https://github.com/ek01099668377-source/benaak-updates/releases/download/v1.1.0/benaak-v1.1.0-release.apk",
+  "sha256": "6761dc9dff6a16b4e707dd222c46124a4e851d601ef7a9d618997687c067930a"
 }
