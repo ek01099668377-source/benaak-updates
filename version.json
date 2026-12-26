@@ -1,6 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/ek01099668377-source/benaak-updates/releases/download/v1.1.0/benaak-v1.1.0-release.apk",
-  "sha256": "e515d3c1e989e9f3dcf1cd8bb21d94e5fcdee4b5814010058507c610caba77fc"
+    "versionCode":  8,
+    "versionName":  "1.1.1",
+    "title":  "تحديث جديد لتطبيق بناءك (1.1.1)",
+    "notes":  "تحسينات واستقرار. ملاحظة: إذا واجهت تعارض توقيع مع النسخة السابقة فاحذفها أولاً بعد أخذ نسخة احتياطية.",
+    "apkUrl":  "https://github.com/ek01099668377-source/benaak-updates/releases/download/v1.1.1/app-release.apk",
+    "sha256":  "ac45ca78b3b07c98adcad0db6033c0fcf4ebd79f6cb0b2f644cb661699cd8e3e",
+    "forceUpdate":  false
 }
