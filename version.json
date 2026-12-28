@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "1.1.22",
+  "versionCode": 30,
+  "versionName": "1.1.23",
   "title": "تحديث جديد لتطبيق بناءك",
   "notes": "تحسينات عامة وتحديث تلقائي لكاش التطبيق عند تثبيت هذا الإصدار. بياناتك المحفوظة تظل كما هي.",
-  "apkUrl": "https://github.com/ek01099668377-source/benaak-updates/releases/download/v1.1.22/app-release.apk",
-  "sha256": "b051535ed5222d33c4b018fb152cb84c86111de8cd1202824aec0c30d6a33d75",
+  "apkUrl": "https://github.com/ek01099668377-source/benaak-updates/releases/download/v1.1.23/app-release.apk",
+  "sha256": "c13976e725ab54d20a0b4f44ff8273568712ccde6b31b87d1e9ab0104db3fea6",
   "forceUpdate": false
 }
